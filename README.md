@@ -4,7 +4,7 @@
   </a>
 
   <p align="center">
-    <b>Software Engineering Student (7th Semester) | Joinville, SC, Brazil</b><br>
+    <b>Software Engineering Student (8th Semester) | Joinville, SC, Brazil</b><br>
     <a href="https://arturbogo.tech"><strong>Explore my Portfolio »</strong></a>
     <br />
     <br />
