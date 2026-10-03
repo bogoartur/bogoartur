@@ -1,79 +1,29 @@
-<div align="center">
-  <a href="https://arturbogo.tech" target="_blank">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&pause=1000&color=2E91FA&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Artur+Bogo;Software+Developer;Full-Stack+Java+%26+Python;Automation+Enthusiast" alt="Typing SVG" />
-  </a>
+# Artur Bogo
 
-  <p align="center">
-    <b>Software Engineering Student (8th Semester) | Joinville, SC, Brazil</b><br>
-    <a href="https://arturbogo.tech"><strong>Explore my Portfolio »</strong></a>
-    <br />
-    <br />
-    <a href="mailto:arturbogo25@gmail.com">
-      <img src="https://img.shields.io/badge/Email-arturbogo25%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <a href="https://linkedin.com/in/arturbogo">
-      <img src="https://img.shields.io/badge/LinkedIn-Artur%20Bogo-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="https://arturbogo.tech">
-      <img src="https://img.shields.io/badge/Website-arturbogo.tech-20232A?style=flat-square&logo=google-chrome&logoColor=white" alt="Website" />
-    </a>
-  </p>
-</div>
+**Full-stack Software Engineer · React, PHP & PostgreSQL · AI integration and automation**
 
----
+I work on enterprise product flows at SoftExpert and build useful tools for everyday problems. My focus is connecting interfaces, business rules and data so the whole workflow makes sense.
 
-### 👨‍💻 About Me
+[Explore my portfolio](https://www.arturbogo.dev/en-us/) · [LinkedIn](https://www.linkedin.com/in/arturbogo/) · [Email](mailto:arturbogo25@gmail.com)
 
-I am a **Software Developer in training** with practical experience in building full-stack solutions and automating complex workflows. My background includes acting as a technical bridge between users and development teams at **Bosch**, where I diagnosed bugs and optimized large-scale systems.
+## Selected work
 
-*   🔭 **Currently working on:** LLM integrations and React front-ends.
-*   🎓 **Education:** Bachelor's in **Software Engineering** at UNIVILLE (Graduating Dec/2026).
-*   🤖 **Key Interests:** Automation (OpenCV/Selenium), React development and Spring Boot ecosystems.
-*   💼 **Goal:** Seeking an **Internship** or **Junior** position to apply my skills in development and problem-solving.
+| Project | What I built | Stack / status |
+|---|---|---|
+| [Clipurr](https://github.com/bogoartur/Clipurr/tree/feat/clipboard-manager-implementation) | Native clipboard history, deduplication, pinning and image-text search | SwiftUI, AppKit, Apple Vision · in development; full Xcode build verification pending |
+| [PriceScraper](https://github.com/bogoartur/PriceScraper) | KaBuM collection, SQLite current/minimum price records and Telegram queries | Python, BeautifulSoup, SQLite · personal prototype; [sample demo](https://www.arturbogo.dev/en-us/projects/price-scraper/) |
+| [Soletra Solver](https://github.com/bogoartur/fast-soletra-solver) | Portuguese word-list filtering and browser submission of candidates | Python, Selenium · historical automation; [letter-filter demo](https://www.arturbogo.dev/en-us/projects/soletra-solver/) |
 
----
+## Background
 
-### 🛠️ Technical Arsenal
+At SoftExpert, I work across React interfaces, PHP logic and PostgreSQL-backed flows, including AI integration. Previously at Bosch, I investigated fleet-platform issues and documented reproducible bugs for engineering, following an earlier quality role. I also taught English and speak it fluently.
 
-<div align="center">
+Software Engineering at UNIVILLE · December 2026.
 
-| **Languages** | **Back-End** | **Front-End** | **Automation & AI** | **Tools & Cloud** |
-| :---: | :---: | :---: | :---: | :---: |
-| ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) <br> ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) <br> ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white) | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white) <br> ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=spring-security&logoColor=white) <br> ![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge&logo=postman&logoColor=white) | ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) <br> ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) <br> ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) | ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) <br> ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white) <br> ![LLMs](https://img.shields.io/badge/Gen_AI-FF6F00?style=for-the-badge&logo=openai&logoColor=white) | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) <br> ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) <br> ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white) |
+Supporting tools: Java/Spring Boot, Python, SQL, Git, Docker, OpenCV and Selenium. I'm interested in full-stack and product engineering opportunities, including remote work.
 
-</div>
+## Em português
 
----
+Sou engenheiro de software full-stack. Na SoftExpert, trabalho entre interface, regras de negócio e dados; fora do trabalho, crio apps e automações para problemas do dia a dia. React, PHP e PostgreSQL são o foco da minha atuação, com integrações de IA e automação como capacidades práticas.
 
-### 🚀 Featured Projects
-
-Here are some of the "epic" automations and applications I've built.
-
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **[TikTokGPhotosRemover](https://github.com/bogoartur/TikTokGPhotosRemover)** | **Computer Vision Script.** A smart tool that scans your Google Photos backup and uses OpenCV (Haar-Cascade) to detect and delete saved TikTok videos, freeing up cloud storage (Cleared 15GB in testing!). | `Python` `OpenCV` `OS` |
-| **[FastSoletraSolver](https://github.com/bogoartur/fast-soletra-solver)** | **Game Automation Bot.** An intelligent bot that solves the *Soletra* word game in under 90 seconds. It analyzes a full Portuguese dictionary and plays optimally using Selenium. | `Python` `Selenium` `Web Scraping` |
-| **[PriceScraper](https://github.com/bogoartur/PriceScraper)** | **Real-time Deal Monitor.** Monitors 3,000+ products and sends instant alerts via Telegram when a major discount is detected. | `Python` `Telegram API` `BeautifulSoup` |
-| **[LLM-WebUi](https://github.com/bogoartur/LLM-WebUi)** | **Local AI Interface.** My personal take on a friendly Web UI to interact with locally hosted Large Language Models (LLMs). | `CSS` `Python` `LLMs` |
-| **[A-website](https://github.com/bogoartur/A-website)** | **Full-Stack Social Network.** A functional Twitter clone featuring authentication, posts, likes, comments, and real-time user interactions. | `Java` `Spring Boot` `MySQL` `Thymeleaf` |
-
----
-
-### ⚡ Github Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bogoartur&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Artur's GitHub Stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bogoartur&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165"/>
-</div>
-<br>
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bogoartur&theme=tokyonight&hide_border=true" alt="Streak Stats" />
-</div>
-
----
-
-<div align="center">
-  <p><i>"Quality is not an act, it is a habit."</i></p>
-  <p>Let's connect!</p>
-  <a href="https://linkedin.com/in/arturbogo">LinkedIn</a> • <a href="https://arturbogo.tech">Portfolio</a> • <a href="https://github.com/bogoartur">GitHub</a>
-</div>
+[Portfólio em português](https://www.arturbogo.dev/) · [Currículo](https://www.arturbogo.dev/resume/Artur_Bogo_CV.pdf)
