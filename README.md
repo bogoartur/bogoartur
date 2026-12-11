@@ -1,29 +1,27 @@
+[![Artur Bogo · Full-stack software engineer in Joinville, Brazil](art/header.svg)](https://www.arturbogo.dev/en-us/)
+
 # Artur Bogo
 
-**Full-stack Software Engineer · React, PHP & PostgreSQL · AI integration and automation**
+I’m a full-stack software engineer at **SoftExpert** in Joinville, Brazil. I build React interfaces, write PHP business logic and integrate AI features into SE Suite, with PostgreSQL for storage. My personal projects range from a native macOS clipboard app in Swift to price tracking and word games in Python.
 
-I work on enterprise product flows at SoftExpert and build useful tools for everyday problems. My focus is connecting interfaces, business rules and data so the whole workflow makes sense.
+[Portfolio](https://www.arturbogo.dev/en-us/) · [Résumé](https://www.arturbogo.dev/resume/Artur_Bogo_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/arturbogo/) · [Email](mailto:arturbogo25@gmail.com)
 
-[Explore my portfolio](https://www.arturbogo.dev/en-us/) · [LinkedIn](https://www.linkedin.com/in/arturbogo/) · [Email](mailto:arturbogo25@gmail.com)
+## Three questions I built tools to answer
 
-## Selected work
+[![Clipurr · local image search](art/clipurr.svg)](https://github.com/bogoartur/Clipurr)
 
-| Project | What I built | Stack / status |
-|---|---|---|
-| [Clipurr](https://github.com/bogoartur/Clipurr/tree/feat/clipboard-manager-implementation) | Native clipboard history, deduplication, pinning and image-text search | SwiftUI, AppKit, Apple Vision · in development; full Xcode build verification pending |
-| [PriceScraper](https://github.com/bogoartur/PriceScraper) | KaBuM collection, SQLite current/minimum price records and Telegram queries | Python, BeautifulSoup, SQLite · personal prototype; [sample demo](https://www.arturbogo.dev/en-us/projects/price-scraper/) |
-| [Soletra Solver](https://github.com/bogoartur/fast-soletra-solver) | Portuguese word-list filtering and browser submission of candidates | Python, Selenium · historical automation; [letter-filter demo](https://www.arturbogo.dev/en-us/projects/soletra-solver/) |
+**Can I search for a screenshot by a word inside it?** Clipurr keeps clipboard history on my Mac and uses Apple Vision to read the text in images. [Search the sample history](https://www.arturbogo.dev/en-us/projects/clipurr/#lab-title) · [Swift source](https://github.com/bogoartur/Clipurr)
 
-## Background
+[![PriceScraper · current price and recorded low](art/price.svg)](https://github.com/bogoartur/PriceScraper)
 
-At SoftExpert, I work across React interfaces, PHP logic and PostgreSQL-backed flows, including AI integration. Previously at Bosch, I investigated fleet-platform issues and documented reproducible bugs for engineering, following an earlier quality role. I also taught English and speak it fluently.
+**Is this actually a good price?** My Python collector gathered more than 3,000 products on its original run. A Telegram query compares the latest price with the lowest one recorded in SQLite. [Try four sample observations](https://www.arturbogo.dev/en-us/projects/price-scraper/#demo) · [Python source](https://github.com/bogoartur/PriceScraper)
 
-Software Engineering at UNIVILLE · December 2026.
+[![Soletra Solver · seven letters](art/soletra.svg)](https://github.com/bogoartur/fast-soletra-solver)
 
-Supporting tools: Java/Spring Boot, Python, SQL, Git, Docker, OpenCV and Selenium. I'm interested in full-stack and product engineering opportunities, including remote work.
+**What can seven letters rule out?** I filtered Portuguese word lists before submitting guesses with Selenium. The hardest part was deciding which verb forms to remove. [Try the letter filter](https://www.arturbogo.dev/en-us/projects/soletra-solver/#lab) · [Python source](https://github.com/bogoartur/fast-soletra-solver)
 
 ## Em português
 
-Sou engenheiro de software full-stack. Na SoftExpert, trabalho entre interface, regras de negócio e dados; fora do trabalho, crio apps e automações para problemas do dia a dia. React, PHP e PostgreSQL são o foco da minha atuação, com integrações de IA e automação como capacidades práticas.
+Sou engenheiro de software full-stack na **SoftExpert**, em Joinville. Desenvolvo funcionalidades para o SE Suite com React, PHP e PostgreSQL e integro recursos de IA ao produto. Fora do trabalho, gosto de pegar uma pergunta pequena e descobrir até onde consigo chegar com código.
 
-[Portfólio em português](https://www.arturbogo.dev/) · [Currículo](https://www.arturbogo.dev/resume/Artur_Bogo_CV.pdf)
+[Portfólio](https://www.arturbogo.dev/) · [Currículo](https://www.arturbogo.dev/resume/Artur_Bogo_CV.pdf) · [Conversar por e-mail](mailto:arturbogo25@gmail.com)
